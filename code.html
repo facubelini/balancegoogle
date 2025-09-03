@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resultados Financieros de Alphabet - 2T 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet" />
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+        header h1 {
+            color: #4285F4; /* Google Blue */
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34A853; /* Google Green */
+            font-size: 2em;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #EA4335; /* Google Red */
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .highlight-box {
+            background-color: #e8f0fe; /* Light blue */
+            border-left: 5px solid #4285F4;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .highlight-box p {
+            margin: 0;
+            font-size: 1.1em;
+            font-weight: 400;
+        }
+        .highlight-box strong {
+            color: #1a73e8;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #555;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.9em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+        .total-row th, .total-row td {
+            background-color: #e0e0e0;
+            font-weight: 700;
+            border-top: 2px solid #bbb;
+        }
+        .positive {
+            color: #34A853; /* Google Green */
+            font-weight: 700;
+        }
+        .negative {
+            color: #EA4335; /* Google Red */
+            font-weight: 700;
+        }
+        .ceo-quote {
+            font-style: italic;
+            color: #555;
+            margin: 20px 0;
+            padding: 15px 20px;
+            background-color: #fcfcfc;
+            border-left: 4px solid #FBBC04; /* Google Yellow */
+            border-radius: 4px;
+        }
+        .ceo-quote p {
+            margin: 0;
+        }
+        .ceo-quote footer {
+            text-align: right;
+            font-size: 0.9em;
+            margin-top: 10px;
+            color: #777;
+        }
+        .info-box {
+            background-color: #f8f8f8;
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .info-box p {
+            margin: 5px 0;
+            font-size: 0.95em;
+        }
+        .info-box a {
+            color: #4285F4;
+            text-decoration: none;
+        }
+        .info-box a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #777;
+            font-size: 0.9em;
+        }
+        /* Nueva sección EBIT y Margen */
+        .ebit-section {
+            background-color: #fff3e0; /* color suave naranja claro */
+            border-left: 6px solid #FBBC04; /* Google Yellow */
+            padding: 20px 25px;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+        .ebit-section h2 {
+            color: #FBBC04;
+            margin-bottom: 15px;
+        }
+        .ebit-section p {
+            font-size: 1.2em;
+            margin: 8px 0;
+        }
+        .ebit-value {
+            font-weight: 700;
+            color: #e37400;
+        }
+        /* Sección comparativa */
+        .comparative-section {
+            background-color: #e3f2fd; /* azul claro */
+            border-left: 6px solid #4285F4; /* Google Blue */
+            padding: 20px 25px;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+        .comparative-section h2 {
+            color: #4285F4;
+            margin-bottom: 15px;
+        }
+        .comparative-section table {
+            margin-top: 0;
+        }
+        /* Sección puntos principales */
+        .key-points {
+            background-color: #f1f8e9; /* verde claro */
+            border-left: 6px solid #34A853; /* Google Green */
+            padding: 20px 25px;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+        .key-points h2 {
+            color: #34A853;
+            margin-bottom: 15px;
+        }
+        .key-points ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            font-size: 1.1em;
+        }
+        .key-points ul li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Resultados Financieros de Alphabet</h1>
+            <p>Segundo Trimestre Finalizado el 30 de junio de 2025</p>
+            <p>NASDAQ: GOOG, GOOGL</p>
+        </header>
+
+        <section>
+            <h2>Resumen Ejecutivo</h2>
+            <div class="highlight-box">
+                <p><strong>Ingresos Consolidados:</strong> <span class="positive">\$96.4 mil millones</span> (↑ 14% interanual, 13% en moneda constante)</p>
+                <p><strong>Beneficio Neto:</strong> <span class="positive">↑ 19%</span></p>
+                <p><strong>EPS Diluido:</strong> <span class="positive">\$2.31</span> (↑ 22%)</p>
+            </div>
+            <p>Alphabet Inc. reportó un trimestre sobresaliente con un crecimiento robusto en todas sus áreas de negocio. Google Search & other, YouTube ads, Google subscriptions, platforms, and devices, y Google Cloud, todos mostraron un crecimiento de dos dígitos.</p>
+        </section>
+
+        <!-- Nueva sección EBIT y Margen -->
+        <section class="ebit-section">
+            <h2>EBIT y Margen Operativo</h2>
+            <p><strong>EBIT aproximado (Ingresos Operativos):</strong> <span class="ebit-value">\$31,271 millones</span></p>
+            <p><strong>Margen Operativo:</strong> <span class="ebit-value">32.4%</span></p>
+            <p><em>Nota:</em> El EBIT se aproxima a los ingresos operativos reportados. El margen operativo representa la rentabilidad después de costos y gastos operativos.</p>
+        </section>
+
+        <!-- Nueva sección comparativa -->
+        <section class="comparative-section">
+            <h2>Comparativo EBIT y Margen Operativo (2T 2024 vs 2T 2025)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Métrica</th>
+                        <th>2T 2024</th>
+                        <th>2T 2025</th>
+                        <th>Cambio %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>EBIT (Ingresos Operativos)</td>
+                        <td>\$27,425 millones</td>
+                        <td>\$31,271 millones</td>
+                        <td class="positive">14.0%</td>
+                    </tr>
+                    <tr>
+                        <td>Margen Operativo</td>
+                        <td>32.0%</td>
+                        <td>32.4%</td>
+                        <td class="positive">+0.4 pp</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Nueva sección puntos principales -->
+        <section class="key-points">
+            <h2>Puntos Principales que Provocaron Cambios en los Resultados</h2>
+            <ul>
+                <li><strong>Crecimiento robusto en Google Search & other:</strong> Incremento de ingresos de dos dígitos impulsado por nuevas características de IA como AI Overviews y AI Mode.</li>
+                <li><strong>Fuerte desempeño de YouTube Ads y suscripciones:</strong> Continuación del crecimiento en monetización y expansión de servicios de suscripción.</li>
+                <li><strong>Google Cloud:</strong> Crecimiento significativo del 32% en ingresos, con aumento en cartera de pedidos y rentabilidad, alcanzando una tasa de ejecución anual superior a \$50 mil millones.</li>
+                <li><strong>Incremento en gastos de capital:</strong> Aumento de inversión en infraestructura y tecnología para soportar la demanda creciente, especialmente en Cloud y productos de IA.</li>
+                <li><strong>Mejora en otros ingresos netos:</strong> Incremento notable en otros ingresos (gastos), neto, contribuyendo positivamente al beneficio neto.</li>
+                <li><strong>Gestión eficiente de costos operativos:</strong> Mantener el margen operativo estable en 32.4% a pesar del crecimiento y mayores inversiones.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Mensaje del CEO - Sundar Pichai</h2>
+            <div class="ceo-quote">
+                <p>"Tuvimos un trimestre sobresaliente, con un crecimiento robusto en toda la compañía. Estamos liderando la frontera de la IA y avanzando a un ritmo increíble. La IA está impactando positivamente cada parte del negocio, impulsando un fuerte impulso."</p>
+                <footer>— Sundar Pichai, CEO de Alphabet</footer>
+            </div>
+            <ul>
+                <li><strong>IA:</strong> Impactando positivamente cada parte del negocio, impulsando un fuerte impulso.</li>
+                <li><strong>Search:</strong> Crecimiento de ingresos de dos dígitos, con buen rendimiento de nuevas características como AI Overviews y AI Mode.</li>
+                <li><strong>YouTube y Suscripciones:</strong> Fuerte rendimiento continuo.</li>
+                <li><strong>Google Cloud:</strong> Fuerte crecimiento en ingresos, cartera de pedidos y rentabilidad. Su tasa de ejecución de ingresos anuales supera los \$50 mil millones.</li>
+                <li><strong>Inversión Futura:</strong> Aumento de la inversión en gastos de capital en 2025 a aproximadamente \$85 mil millones debido a la fuerte demanda de productos y servicios Cloud.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Destacados Financieros Clave (en millones de USD, excepto EPS)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Métrica</th>
+                        <th>30 de junio de 2024</th>
+                        <th>30 de junio de 2025</th>
+                        <th>Cambio %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ingresos</td>
+                        <td>\$84,742</td>
+                        <td>\$96,428</td>
+                        <td class="positive">14%</td>
+                    </tr>
+                    <tr>
+                        <td>Ingresos Operativos</td>
+                        <td>\$27,425</td>
+                        <td>\$31,271</td>
+                        <td class="positive">14%</td>
+                    </tr>
+                    <tr>
+                        <td>Margen Operativo</td>
+                        <td>32%</td>
+                        <td>32%</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Otros ingresos (gastos), neto</td>
+                        <td>\$126</td>
+                        <td>\$2,662</td>
+                        <td class="positive">2013%</td>
+                    </tr>
+                    <tr>
+                        <td>Beneficio Neto</td>
+                        <td>\$23,619</td>
+                        <td>\$28,196</td>
+                        <td class="positive">19%</td>
+                    </tr>
+                    <tr>
+                        <td>EPS Diluido</td>
+                        <td>\$1.89</td>
+                        <td>\$2.31</td>
+                        <td class="positive">22%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Ingresos por Segmento (en millones de USD)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Segmento</th>
+                        <th>30 de junio de 2024</th>
+                        <th>30 de junio de 2025</th>
+                        <th>Cambio %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Google Search & other</td>
+                        <td>\$48,509</td>
+                        <td>\$54,190</td>
+                        <td class="positive">11.7%</td>
+                    </tr>
+                    <tr>
+                        <td>YouTube ads</td>
+                        <td>\$8,663</td>
+                        <td>\$9,796</td>
+                        <td class="positive">13.1%</td>
+                    </tr>
+                    <tr>
+                        <td>Google Network</td>
+                        <td>\$7,444</td>
+                        <td>\$7,354</td>
+                        <td class="negative">-1.2%</td>
+                    </tr>
+                    <tr>
+                        <td>Google advertising (Total)</td>
+                        <td>\$64,616</td>
+                        <td>\$71,340</td>
+                        <td class="positive">10.4%</td>
+                    </tr>
+                    <tr>
+                        <td>Google subscriptions, platforms, and devices</td>
+                        <td>\$9,312</td>
+                        <td>\$11,203</td>
+                        <td class="positive">20.3%</td>
+                    </tr>
+                    <tr class="total-row">
+                        <th>Google Services (Total)</th>
+                        <th>\$73,928</th>
+                        <th>\$82,543</th>
+                        <th class="positive">11.6%</th>
+                    </tr>
+                    <tr>
+                        <td>Google Cloud</td>
+                        <td>\$10,347</td>
+                        <td>\$13,624</td>
+                        <td class="positive">31.7%</td>
+                    </tr>
+                    <tr>
+                        <td>Other Bets</td>
+                        <td>\$365</td>
+                        <td>\$373</td>
+                        <td class="positive">2.2%</td>
+                    </tr>
+                    <tr>
+                        <td>Hedging gains (losses)</td>
+                        <td>\$102</td>
+                        <td>(\$112)</td>
+                        <td class="negative">-209.8%</td>
+                    </tr>
+                    <tr class="total-row">
+                        <th>Total Ingresos</th>
+                        <th>\$84,742</th>
+                        <th>\$96,428</th>
+                        <th class="positive">13.8%</th>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Resultados Operativos por Segmento (en millones de USD)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Segmento</th>
+                        <th>30 de junio de 2024</th>
+                        <th>30 de junio de 2025</th>
+                        <th>Cambio %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Google Services</td>
+                        <td>\$29,674</td>
+                        <td>\$33,063</td>
+                        <td class="positive">11.4%</td>
+                    </tr>
+                    <tr>
+                        <td>Google Cloud</td>
+                        <td>\$1,172</td>
+                        <td>\$2,826</td>
+                        <td class="positive">141.1%</td>
+                    </tr>
+                    <tr
